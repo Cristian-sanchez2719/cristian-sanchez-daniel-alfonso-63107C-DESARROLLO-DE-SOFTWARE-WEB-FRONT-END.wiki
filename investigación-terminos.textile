@@ -21,8 +21,58 @@ Git es uno de estos sistemas de control, que permite comparar el código de un a
 # Git commit
  Este sea quizás el comando más utilizado de Git. Una vez que se llega a cierto punto en el desarrollo, queremos guardar nuestros cambios (quizás después 
  de una tarea o asunto específico). 
-* QUE ES ANGULAR
+· Git Branch: Muestra las ramas que hay en el repositorio situado.
 
-* QUE ES TYPESCRIPT
+· Git rm: Elimina los archivos tanto del repositorio como del sistema.
 
-* QUE ES NODEJS
+· Git tag: Agrega una etiqueta al historial del repositorio.
+
+· Git merge: Fusiona los cambios desde dos ramas distintas.
+
+· Git init: Inicia un nuevo repositorio Git en el directorio.
+
+· Git log: Muestra el historial de Commits.
+
+* . Que es Angular:
+
+* Angular es un lenguaje de desarrollo de aplicaciones web que se ha mantenido por Google, se utiliza para construir webs dinámicas y solo una página.
+
+Tiene las siguientes características:
+
+· Lenguaje TypeScript.
+
+· Arquitectura en bloques de construcción.
+
+· Los datos se ven reflejados en el interfaz y en el backend.
+
+· Contiene dependencias para el testing del código.
+
+· Directivas predefinidas como: ng-if, ng-for y ng-switch y personalizadas.
+
+· Servicios para la manipulación de datos y otras operaciones comunes
+
+* . Que es TypeScript:
+
+Es un lenguaje de programación de código abierto de Microsoft, este se basa en JavaScript y añade funcionalidades.
+
+Las funcionalidades son:
+
+· Tipado Estático.
+
+· Módulos de clases y herencias.
+
+· Interfaces.
+
+· Inferencia de datos.
+
+· Arreglos de longitud fija.
+
+Entre otras…
+
+4* . Node.Js
+
+Es un entorno de JavaScript del lado del servidor que permite ejecutar el código de JavaScript en un navegador web.
+
+Node.js es utilizado para desarrollar diversos tipos de aplicaciones, incluyendo aplicaciones web, APIs, servidores en tiempo real, herramientas de línea de comandos, entre otros.
+
+Node.js permite a los desarrolladores utilizar JavaScript para escribir código del lado del servidor. Esto unifica el lenguaje de programación en el desarrollo tanto del lado del cliente como del servidor.
